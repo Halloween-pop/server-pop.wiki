@@ -11,8 +11,8 @@ POST /api/auth/signup
 
 \
 []()
-* Request
-```
+**Request**
+```json
 {
     ""success"": true,
     ""message"": ""회원가입 성공"",
@@ -21,9 +21,9 @@ POST /api/auth/signup
 ```
 \
 []()
-* Response
+**Response**
 > 필요한 파라미터를 전달하지 않은경우
-```
+```json
 {
     ""success"": false,
     ""message"": ""필요한 값이 없습니다. 없는 값은 nickname 입니다""
@@ -32,7 +32,7 @@ POST /api/auth/signup
 \
 []()
 > 이미 존재하는 아이디거나 닉네임인 경우
-```
+```json
 {
     ""success"": false,
     ""message"": ""존재하는 아이디 및 닉네임 입니다.""
