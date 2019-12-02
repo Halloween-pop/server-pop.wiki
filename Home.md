@@ -38,3 +38,11 @@ POST /api/auth/signup
     "message": "존재하는 아이디 및 닉네임 입니다."
 }			
 ```
+\
+\
+[]()
+ | Key | Value | Type |
+|:---:|:---:|:---:|
+| id | 아이디 | CHAR(45) |
+| password | 비밀번호 | CHAR(45) |
+| nickname | 닉네임 | CHAR(45) |
