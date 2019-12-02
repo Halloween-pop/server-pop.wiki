@@ -43,6 +43,7 @@ POST /api/auth/signup
 []()
 
 **Body**
+
 | Key | Value | Type |
 |:---:|:---:|:---:|
 |password|비밀번호|CHAR(45)|
