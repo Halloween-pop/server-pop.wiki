@@ -7,12 +7,12 @@
 ```http
 POST /api/auth/signup
 ```
-*Context-type : application/json*
+> Context-type : application/json
 
 
 \
 []()
-* **Request**
+**Request**
 ```json
 {
     "success": true,
@@ -22,7 +22,7 @@ POST /api/auth/signup
 ```
 \
 []()
-* **Response**
+**Response**
 > 필요한 파라미터를 전달하지 않은경우
 ```json
 {
