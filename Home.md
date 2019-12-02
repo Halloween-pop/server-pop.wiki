@@ -45,4 +45,4 @@ POST /api/auth/signup
 |:---:|:---:|:---:|
 | id | 아이디 | CHAR(45)
 | password | 비밀번호 | CHAR(45)
-| nickname | 닉네임 | CHAR(45)
+| nickname | 닉네임 | CHAR(45) |
