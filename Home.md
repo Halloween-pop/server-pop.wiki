@@ -46,5 +46,6 @@ POST /api/auth/signup
 
 | Key | Value | Type |
 |:---:|:---:|:---:|
+|id|아이디|CHAR(45)|
 |password|비밀번호|CHAR(45)|
 |nickname|표시될 닉네임|CHAR(45)
