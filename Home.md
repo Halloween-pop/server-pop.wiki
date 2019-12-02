@@ -44,3 +44,8 @@ POST /api/auth/signup
 | Key | Value | Type |
 |:---:|:---:|:---:|
 | id | 아이디 | CHAR(45)|
+
+
+| AnalysisActivity | CategoryFragment | DetailedActivity | CategoryContentFragment |
+|:---:|:---:|:---:|:---:|
+|![image](./readmeImg/capture/AnalysisActivity.png)|![image](./readmeImg/capture/CategoryFragment.png)|![image](./readmeImg/capture/DetailedActivity.png) |![image](./readmeImg/capture/CategoryContentFragment.png)
