@@ -41,7 +41,7 @@ POST /api/auth/signup
 \
 \
 []()
- | Key | Value | Type |
+| Key | Value | Type |
 |:---:|:---:|:---:|
 | id | 아이디 | CHAR(45) |
 | password | 비밀번호 | CHAR(45) |
