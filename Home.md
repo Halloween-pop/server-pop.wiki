@@ -7,7 +7,8 @@
 ```http
 POST /api/auth/signup
 ```
-> Context-type : application/json
+*Context-type : application/json*
+
 
 \
 []()
@@ -34,6 +35,6 @@ POST /api/auth/signup
 ```json
 {
     "success": false,
-    "message": ""존재하는 아이디 및 닉네임 입니다.""
+    "message": "존재하는 아이디 및 닉네임 입니다."
 }			
 ```
